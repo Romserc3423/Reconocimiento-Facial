@@ -1,0 +1,7 @@
+mediapipe==0.10.35
+opencv-python
+numpy
+PyAutoGUI==0.9.54
+matplotlib
+sounddevice
+pillow
