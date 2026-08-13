@@ -1,0 +1,23 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Modelo descargable (se baja solo al ejecutar)
+*.task
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.sublime-*
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
